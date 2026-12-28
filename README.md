@@ -1,4 +1,4 @@
-# Contour Common Fieldnotes — reconstructed draft
+# Contour Common Fieldnotes — verified source preview
 
 ![Original contour cover](site/assets/cover.svg)
 
@@ -34,3 +34,8 @@ Native inputs, labelled controls, pressed save state, live status, visible focus
 
 ## Deployment and verification
 The reconstructed final candidate includes a genuine Chrome CDP fixture at 930/390/320 pixels with normal and reduced motion; it tests filters, section anchors, keyboard and touch, persisted IDs, malformed storage and menu. It requires installed Chrome; browser execution has not been confirmed locally. A separate pinned Pages verify/deploy workflow checks source determinism, model, synthetic app, local HTTP and hosted browser before deployment. A read-only-pinned CodeQL workflow scans JS/TS, Python and Actions with security-event permissions scoped to analysis. See [deployment](docs/DEPLOYMENT.md), [SEO](docs/SEO.md), [accessibility](docs/ACCESSIBILITY.md) and [design](docs/DESIGN.md). No public release or registry workflow exists.
+
+
+[Live journal](https://brajesh31-dev.github.io/contour-common-fieldnotes/)
+
+At exact reconstructed source commit `73b17d622419aa15ed5445c233fecec65faca85c`, [Pages and hosted Chrome](https://github.com/brajesh31-dev/contour-common-fieldnotes/actions/runs/52248742901), [independent verification](https://github.com/brajesh31-dev/contour-common-fieldnotes/actions/runs/52248742817) and [CodeQL](https://github.com/brajesh31-dev/contour-common-fieldnotes/actions/runs/52248742821) succeeded. The actual hosted browser job passed its 60 route/viewport/motion checks and interactions. Direct public verification matched 21 exact generated files; an unknown route returned genuine HTTP 404. Live visual review verified Winter + Threshold yielded one of four fictional observations, saved The pause at a threshold to the local reading list across navigation, then removed it and confirmed zero saved. All four actual security alert lists showed zero open findings. This source preview has no license/release or registry publication.
